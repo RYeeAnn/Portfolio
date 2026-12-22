@@ -24,7 +24,7 @@ import Rally4 from '../../assets/Rally4.png';
 // Simplified project data
 const projectData = {
 	'rally': {
-		title: 'Rally',
+		title: 'Rally (currently offline)',
 		subtitle: 'Sports Captain Toolkit for Recreational Leagues',
 		heroImage: Rally2,
 		description: 'Rally is a full-stack web app that helps recreational sports captains manage rosters, track per-player payments, and send payment reminders. Also supports non-captains logging personal dues for leagues they play in but don\'t run.',
@@ -39,7 +39,7 @@ The app covers the full lifecycle of a league season. Captains create events wit
 
 The trickier problem was the non-captain case. Most payment-tracking apps assume you are always the one in charge. Rally handles the reality that you might captain one league on Saturday and be just a player in two others during the week. Non-captain events bypass the roster infrastructure entirely and track a single personal payment against an amount owed.`,
 		techStack: ['React 18', 'TypeScript', 'Tailwind CSS', 'Vite', 'React Router v6', 'Recharts', 'Node.js', 'Express', 'Prisma ORM', 'PostgreSQL', 'JWT', 'bcrypt'],
-		liveUrl: 'https://rally-app.netlify.app',
+		liveUrl: null,
 		githubUrl: null,
 		images: [Rally2, Rally1, Rally3, Rally4],
 		tags: ['Full Stack Development', 'Product Design']
@@ -117,7 +117,7 @@ I built this website to modernize her business and create a professional online 
 
 The website features an online booking system, service showcase, contact information, and a gallery of her work.`,
 		techStack: ['React', 'TypeScript', 'Tailwind CSS'],
-		liveUrl: 'https://www.rubyshairsalon.ca/',
+		liveUrl: 'https://rhs-git-main-ryans-projects-22899e46.vercel.app/',
 		githubUrl: null,
 		images: [RHS],
 		tags: ['Freelance', 'Front-End Development']
@@ -287,4 +287,4 @@ function ProjectDetail() {
 	);
 }
 
-export default ProjectDetail; 
+export default ProjectDetail;

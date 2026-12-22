@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import './About.scss';
+import motorolaLogo from '../../assets/Motorola_Solutions.png';
 import dnaLogo from '../../assets/dnaLogo.png';
 import atriaLogo from '../../assets/atriaLogo.jpeg';
 import codeninjasLogo from '../../assets/codeninjasLogo.jpeg';
@@ -15,16 +16,25 @@ function About() {
   const experiences = [
     {
       id: 0,
-      role: 'Full Stack Developer',
-      company: 'Dynamic Needs Analysis',
-      dates: 'Nov 2025 – Present',
-      logo: dnaLogo,
-      fullDescription: 'Working on a large SaaS financial planning platform used by financial advisors in production. I contributed to Helix, an AI assistant built on OpenAI GPT-4, by handling document uploads and chunking them for indexing with Azure AI Search so advisors can query their own data. I also shipped production features used by real users, hardened security on several HTTP endpoints, and refactored the i18n internationalization setup to fix TypeScript compile errors that were blocking pushes to main. The codebase has 30+ API endpoints and hundreds of UI components, so a lot of the work involves understanding existing systems carefully before touching them.',
-      techStack: ['React', 'TypeScript', 'Express.js', 'Azure PostgreSQL', 'OpenAI GPT-4', 'Azure AI Search', 'Tailwind CSS', 'Radix UI', 'i18next', 'Zod', 'JWT', 'Webflow'],
+      role: 'Software Developer',
+      company: 'Motorola Solutions',
+      dates: 'Jun 2026 – Present',
+      logo: motorolaLogo,
+      fullDescription: "Working on Unity Access, an access control platform used to manage who can get into buildings. I wrote the team's first AI-Native SDLC playbook for it, setting safeguards for how AI-assisted changes are planned, reviewed and verified. I'm also moving AWS Lambda deployments from ZIP bundles to Docker images, modernizing the web interface, strengthening security and improving the sign-in experience.",
+      techStack: ['React', 'TypeScript', 'Ruby on Rails', 'Node.js', 'Python', 'C#', 'AWS (Lambda, ECR, CloudFormation)', 'Docker', 'LDAP'],
       current: true,
     },
     {
       id: 1,
+      role: 'Software Developer',
+      company: 'Dynamic Needs Analysis',
+      dates: 'Nov 2025 – Feb 2026',
+      logo: dnaLogo,
+      fullDescription: 'Worked on a large SaaS financial planning platform used by financial advisors in production. I contributed to Helix, an AI assistant built on OpenAI GPT-4, by handling document uploads and chunking them for indexing with Azure AI Search so advisors could query their own data. I also shipped production features used by real users, hardened security on several HTTP endpoints, and refactored the i18n internationalization setup to fix TypeScript compile errors that were blocking pushes to main. The codebase had 30+ API endpoints and hundreds of UI components, so much of the work involved understanding existing systems carefully before touching them.',
+      techStack: ['React', 'TypeScript', 'Express.js', 'Azure PostgreSQL', 'OpenAI GPT-4', 'Azure AI Search', 'Tailwind CSS', 'Radix UI', 'i18next', 'Zod', 'JWT', 'Webflow'],
+    },
+    {
+      id: 2,
       role: 'Full Stack Developer',
       company: 'Atria Community',
       dates: 'May 2024 – Nov 2025',
@@ -34,16 +44,16 @@ function About() {
       link: 'https://atriacoop.netlify.app',
     },
     {
-      id: 2,
+      id: 3,
       role: 'Code Instructor',
       company: 'Code Ninjas',
       dates: 'Sept 2024 – Nov 2025',
       logo: codeninjasLogo,
-      fullDescription: 'Teach kids aged 7–14 the foundations of JavaScript, Unity, and game development through hands-on lessons in a high-energy, mentor-style environment.',
+      fullDescription: 'Taught kids aged 7–14 the foundations of JavaScript, Unity, and game development through hands-on lessons in a high-energy, mentor-style environment.',
       techStack: ['JavaScript', 'Unity'],
     },
     {
-      id: 3,
+      id: 4,
       role: 'Web Developer',
       company: 'Sniff & Bark',
       dates: 'Feb 2024 – May 2024',
@@ -67,7 +77,7 @@ function About() {
                 aria-expanded={expandedId === exp.id}
               >
                 <div className="experience__header-left">
-                  <img src={exp.logo} alt={exp.company} className="experience__logo" />
+                  {exp.logo && <img src={exp.logo} alt={exp.company} className={`experience__logo ${exp.company === 'Motorola Solutions' ? 'experience__logo--motorola' : ''}`} />}
                   <div className="experience__header-text">
                     <span className="experience__role">
                       {exp.role}

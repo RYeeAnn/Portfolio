@@ -26,7 +26,7 @@ function AboutPage() {
                                 </p>
 
                                 <p>
-                                    I'm a Full Stack Developer based in Vancouver with over two years of experience across fintech, community platforms, and software education. I've built financial planning tools and an AI assistant used by financial advisors, shipped a full-stack community platform from the ground up, and taught programming to kids on the side.
+                                    I'm a Software Developer based in Vancouver, currently at Motorola Solutions, with over two years of experience across physical security, fintech, community platforms and software education. I work on access control software, and before that I built financial planning tools and an AI assistant for financial advisors, shipped a full-stack community platform from the ground up, and taught programming to kids on the side.
                                 </p>
 
                                 <p>

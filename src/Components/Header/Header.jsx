@@ -118,7 +118,7 @@ function Header() {
           <span className="header__divider">|</span>
 
           <a
-            href="https://drive.google.com/file/d/1Efl985lb5m5wkD1jZ1D_IFsL1cAiUlws/view?usp=sharing"
+            href="https://drive.google.com/file/d/1VfLr2m1H3vpXWlq5WgOCFf5rc3cDBLzE/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="header__social-link"
@@ -185,7 +185,7 @@ function Header() {
             Contact
           </RouterLink>
           <a
-            href="https://drive.google.com/file/d/1Efl985lb5m5wkD1jZ1D_IFsL1cAiUlws/view?usp=sharing"
+            href="https://drive.google.com/file/d/1VfLr2m1H3vpXWlq5WgOCFf5rc3cDBLzE/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="header__mobile-link"

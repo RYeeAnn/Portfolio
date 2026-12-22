@@ -5,11 +5,11 @@ import './Projects.scss';
 const projects = [
   {
     id: 'rally',
-    name: 'Rally',
+    name: 'Rally (currently offline)',
     subtitle: 'Sports captain & payment tracker',
     description: 'A full-stack web app that helps recreational sports captains manage rosters, track per-player payments, and send payment reminders. Also supports non-captains tracking their own personal dues.',
     tech: 'React · TypeScript · Tailwind CSS · Node.js · Express · PostgreSQL · Prisma · JWT',
-    live: 'https://rally-app.netlify.app',
+    live: null,
   },
   {
     id: 'townhall',
@@ -25,7 +25,7 @@ const projects = [
     subtitle: 'Booking site for a private salon',
     description: "Project for my mother's private hair salon. Replaced a manual notebook with an online booking system. Clients browse services and book appointments without calling.",
     tech: 'React · TypeScript · Tailwind CSS',
-    live: 'https://www.rubyshairsalon.ca/',
+    live: 'https://rhs-git-main-ryans-projects-22899e46.vercel.app/',
   },
   {
     id: 'applying-assistant',

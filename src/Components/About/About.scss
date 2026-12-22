@@ -87,7 +87,11 @@
     height: 40px;
     object-fit: cover;
     flex-shrink: 0;
-    border: 1px solid #eee;
+    border: none;
+
+    &--motorola {
+      transform: scale(1.9);
+    }
   }
 
   &__role {
