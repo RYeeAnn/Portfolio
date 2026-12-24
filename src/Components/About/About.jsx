@@ -20,7 +20,7 @@ function About() {
       company: 'Motorola Solutions',
       dates: 'Jun 2026 – Present',
       logo: motorolaLogo,
-      fullDescription: "Working on Unity Access, an access control platform used to manage who can get into buildings. I wrote the team's first AI-Native SDLC playbook for it, setting safeguards for how AI-assisted changes are planned, reviewed and verified. I'm also moving AWS Lambda deployments from ZIP bundles to Docker images, modernizing the web interface, strengthening security and improving the sign-in experience.",
+      fullDescription: "I work on Unity Access, an enterprise on-premises access-control platform, and Alta Access's cloud infrastructure. These related products help organizations securely manage access to their facilities and security operations. My contributions span cloud infrastructure, application development, security, and user experience. As part of the core team advancing Unity Access’s AI-Native SDLC initiative, I authored the team’s initial playbook and helped define its verification process.",
       techStack: ['React', 'TypeScript', 'Ruby on Rails', 'Node.js', 'Python', 'C#', 'AWS (Lambda, ECR, CloudFormation)', 'Docker', 'LDAP'],
       current: true,
     },
